@@ -1,0 +1,23 @@
+<h2> 🏠 HOME </h2>
+    <ul>
+        <li>[[팀원소개]]</li>
+</ul>
+
+<h2> 📚 Ground Rule </h2>
+    <ul>
+        <li>[[팀규칙]]</li>
+    </ul>
+
+<h2> 📝 회의록 </h2>
+    <details>
+        <summary>
+            week1
+        </summary>
+        <ul>
+            <li>[[Day01]]</li>
+            <li>[[Day02]]</li>
+        </ul>
+    </details>
+ 
+
+<h2> <a href="https://www.notion.so/_Web19-2c31150b31ad80ba9a71c2a17c63e693?source=copy_link">📒 팀 노션</a> </h2>
