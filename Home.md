@@ -21,4 +21,9 @@
 </table>
 </div>
 
-## **[Web19] 공동 목표**
+## [Web19] 공동 목표
+
+## 주간일정
+<div align="center">
+    <img width="670" height="auto" alt="image" src="https://github.com/user-attachments/assets/ec2e8d8c-8142-4ec9-8d06-39c9ea5ed226" />
+</div>
