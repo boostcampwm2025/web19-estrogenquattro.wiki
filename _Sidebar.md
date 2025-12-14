@@ -18,6 +18,7 @@
             <li>[[Day02]]</li>
             <li>[[Day03]]</li>
             <li>[[Day04]]</li>
+            <li>[[Day05]]</li>
         </ul>
     </details>
  
