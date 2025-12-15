@@ -26,7 +26,7 @@
             week2
         </summary>
         <ul>
-            <li>[[w02-day01|Day01]]</li>
+            <li>[[Day01|w02-day01]]</li>
         </ul>
     </details>
 
