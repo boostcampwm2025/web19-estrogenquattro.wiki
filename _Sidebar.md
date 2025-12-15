@@ -21,6 +21,14 @@
             <li>[[Day05]]</li>
         </ul>
     </details>
- 
+    <details>
+        <summary>
+            week2
+        </summary>
+        <ul>
+            <li>[[week02/Day01]]</li>
+        </ul>
+    </details>
+
 
 <h2> <a href="https://www.notion.so/_Web19-2c31150b31ad80ba9a71c2a17c63e693?source=copy_link">📒 팀 노션</a> </h2>
