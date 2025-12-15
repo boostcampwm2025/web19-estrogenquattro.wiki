@@ -14,11 +14,11 @@
             week1
         </summary>
         <ul>
-            <li>[[Day01]]</li>
-            <li>[[Day02]]</li>
-            <li>[[Day03]]</li>
-            <li>[[Day04]]</li>
-            <li>[[Day05]]</li>
+            <li>[[Day01|w01-day01]]</li>
+            <li>[[Day02|w01-day02]]</li>
+            <li>[[Day03|w01-day03]]</li>
+            <li>[[Day04|w01-day04]]</li>
+            <li>[[Day05|w01-day05]]</li>
         </ul>
     </details>
     <details>
