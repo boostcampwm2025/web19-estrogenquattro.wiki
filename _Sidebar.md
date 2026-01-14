@@ -45,6 +45,16 @@
             <li>[[Day05|w05-day05]]</li>
         </ul>
     </details>
+    <details>
+        <summary>
+            week6
+        </summary>
+        <ul>
+            <li>[[Day01|w06-day01]]</li>
+            <li>[[Day02|w06-day02]]</li>
+            <li>[[Day03|w06-day03]]</li>
+        </ul>
+    </details>
 
 <h2> 📋 기획 </h2>
     <ul>
