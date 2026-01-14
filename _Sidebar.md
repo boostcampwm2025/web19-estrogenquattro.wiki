@@ -58,7 +58,7 @@
 
 <h2> 📋 기획 </h2>
     <ul>
-        <li>[[피드백 사전자료|pre-report]]</li>
+        <li>[[기획서|pre-report]]</li>
     </ul>
 
 <h2> <a href="https://www.notion.so/_Web19-2c31150b31ad80ba9a71c2a17c63e693?source=copy_link">📒 팀 노션</a> </h2>
