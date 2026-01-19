@@ -6,9 +6,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 GitHub Wiki for team web19-estrogenquattro (부스트캠프 멤버십 팀 프로젝트)
 
+## 허들 입력 처리
+
+| 입력 유형 | 특징 | 처리 |
+|----------|------|------|
+| **허들 메모** | Slack AI 요약 (참석자, 요약, 작업 항목) | → 회의록 작성 (`wXX-dayYY.md`) |
+| **허들 스크립트** | 전체 대화 기록 (타임스탬프, 발언) | → 기획서 반영 (`pre-report.md`) |
+
+---
+
 ## 회의록 작성 포맷
 
-Slack 허들 메모가 제공되면 아래 포맷으로 회의록을 작성한다.
+허들 메모가 제공되면 아래 포맷으로 회의록을 작성한다.
 
 ```markdown
 # DayXX 회의록
@@ -84,7 +93,7 @@ Slack 허들 메모가 제공되면 아래 포맷으로 회의록을 작성한�
 
 ## 기획서 반영
 
-Slack 허들 스크립트가 제공되면 회의 내용 중 **기획 결정 사항**을 `pre-report.md`에 반영한다.
+허들 스크립트가 제공되면 회의 내용 중 **기획 결정 사항**을 `pre-report.md`에 반영한다.
 
 ### 반영 기준
 
