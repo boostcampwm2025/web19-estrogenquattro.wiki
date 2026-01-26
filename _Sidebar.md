@@ -65,6 +65,16 @@
             <li>[[Day01|w07-day01]]</li>
             <li>[[Day02|w07-day02]]</li>
             <li>[[Day03|w07-day03]]</li>
+            <li>[[Day04|w07-day04]]</li>
+            <li>[[Day05|w07-day05]]</li>
+        </ul>
+    </details>
+    <details>
+        <summary>
+            week8
+        </summary>
+        <ul>
+            <li>[[Day01|w08-day01]]</li>
         </ul>
     </details>
 
