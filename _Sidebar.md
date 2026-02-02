@@ -87,4 +87,23 @@
         <li>[[기획서|pre-report]]</li>
     </ul>
 
+<h2> 🔧 기술 챌린지 </h2>
+    <ul>
+        <li>[[탭 비활성화 타이머 버그|tech-challenge-tab-throttling-timer]]</li>
+        <li>[[맵 리스폰 동기화|tech-challenge-map-respawn-sync]]</li>
+        <li>[[방어적 에러 핸들링|tech-challenge-defensive-error-handling]]</li>
+        <li>[[GraphQL→REST 전환|tech-challenge-graphql-to-rest]]</li>
+    </ul>
+
+<h2> 📐 아키텍처 결정 </h2>
+    <ul>
+        <li>[[ADR-001: Nginx 도입|adr-001-nginx-reverse-proxy]]</li>
+        <li>[[ADR-002: 스쿼시 머지 전략|adr-002-squash-merge-stacked-pr]]</li>
+        <li>[[ADR-003: 주간 리더보드 시즌제|adr-003-weekly-leaderboard-season]]</li>
+        <li>[[ADR-004: SQLite 선택|adr-004-sqlite-selection]]</li>
+        <li>[[ADR-005: 서버 시간 UTC 통일|adr-005-utc-timezone-unification]]</li>
+        <li>[[ADR-006: 포인트 가중치 및 제한 정책|adr-006-point-weight-and-limits]]</li>
+        <li>[[ADR-007: 펫/가챠 시스템 설계|adr-007-pet-gacha-system]]</li>
+    </ul>
+
 <h2> <a href="https://www.notion.so/_Web19-2c31150b31ad80ba9a71c2a17c63e693?source=copy_link">📒 팀 노션</a> </h2>
