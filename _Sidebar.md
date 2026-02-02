@@ -78,6 +78,7 @@
             <li>[[Day02|w08-day02]]</li>
             <li>[[Day03|w08-day03]]</li>
             <li>[[Day04|w08-day04]]</li>
+            <li>[[Day05|w08-day05]]</li>
         </ul>
     </details>
 
