@@ -15,6 +15,7 @@
         <li>[[맵 리스폰 동기화|tech-challenge-map-respawn-sync]]</li>
         <li>[[방어적 에러 핸들링|tech-challenge-defensive-error-handling]]</li>
         <li>[[GraphQL→REST 전환|tech-challenge-graphql-to-rest]]</li>
+        <li>[[SQLite 쓰기 직렬화|tech-challenge-sqlite-write-serialization]]</li>
     </ul>
 
 <h2> 📐 아키텍처 결정 </h2>
@@ -26,6 +27,7 @@
         <li>[[ADR-005: 서버 시간 UTC 통일|adr-005-utc-timezone-unification]]</li>
         <li>[[ADR-006: 포인트 가중치 및 제한 정책|adr-006-point-weight-and-limits]]</li>
         <li>[[ADR-007: 펫/가챠 시스템 설계|adr-007-pet-gacha-system]]</li>
+        <li>[[ADR-008: 프로필 팔로우 단순화|adr-008-profile-follow-simplification]]</li>
     </ul>
 
 <h2> 📝 회의록 </h2>
@@ -99,6 +101,18 @@
             <li>[[Day03|w08-day03]]</li>
             <li>[[Day04|w08-day04]]</li>
             <li>[[Day05|w08-day05]]</li>
+        </ul>
+    </details>
+    <details>
+        <summary>
+            week9
+        </summary>
+        <ul>
+            <li>[[Day01|w09-day01]]</li>
+            <li>[[Day02|w09-day02]]</li>
+            <li>[[Day03|w09-day03]]</li>
+            <li>[[Day04|w09-day04]]</li>
+            <li>[[Day05|w09-day05]]</li>
         </ul>
     </details>
 
