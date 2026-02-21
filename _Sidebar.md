@@ -11,6 +11,7 @@
 
 <h2> 🔧 기술 챌린지 </h2>
     <ul>
+        <li>[[도메인 전환 로그인 루프|tech-challenge-domain-cutover-auth-loop]]</li>
         <li>[[탭 비활성화 타이머 버그|tech-challenge-tab-throttling-timer]]</li>
         <li>[[맵 리스폰 동기화|tech-challenge-map-respawn-sync]]</li>
         <li>[[방어적 에러 핸들링|tech-challenge-defensive-error-handling]]</li>
@@ -28,6 +29,11 @@
         <li>[[ADR-006: 포인트 가중치 및 제한 정책|adr-006-point-weight-and-limits]]</li>
         <li>[[ADR-007: 펫/가챠 시스템 설계|adr-007-pet-gacha-system]]</li>
         <li>[[ADR-008: 프로필 팔로우 단순화|adr-008-profile-follow-simplification]]</li>
+        <li>[[ADR-009: GCP 마이그레이션|adr-009-gcp-migration-for-overseas-launch]]</li>
+        <li>[[ADR-010: GCP 리전/사양 기준안|adr-010-gcp-region-and-instance-baseline]]</li>
+        <li>[[ADR-011: 도메인 리다이렉트 전환|adr-011-domain-cutover-with-redirect]]</li>
+        <li>[[ADR-012: CommitPlease 도메인 확정|adr-012-commitplease-domain-finalization]]</li>
+        <li>[[ADR-013: dev 통합 브랜치 전략|adr-013-dev-branch-staged-release-strategy]]</li>
     </ul>
 
 <h2> 📝 회의록 </h2>
@@ -113,6 +119,25 @@
             <li>[[Day03|w09-day03]]</li>
             <li>[[Day04|w09-day04]]</li>
             <li>[[Day05|w09-day05]]</li>
+        </ul>
+    </details>
+    <details>
+        <summary>
+            week10
+        </summary>
+        <ul>
+            <li>[[Day02|w10-day02]]</li>
+            <li>[[Day03|w10-day03]]</li>
+            <li>[[Day04|w10-day04]]</li>
+            <li>[[Day05|w10-day05]]</li>
+        </ul>
+    </details>
+    <details>
+        <summary>
+            week11
+        </summary>
+        <ul>
+            <li>[[Day05|w11-day05]]</li>
         </ul>
     </details>
 
